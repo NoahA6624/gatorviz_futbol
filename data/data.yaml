@@ -5,7 +5,7 @@ names:
   3: uf_goalkeeper
   4: opp_goalkeeper
   5: referee
-path: ../data
+path: ../../data
 train: ./images/train
 val: ./images/val
 test: ./images/test
