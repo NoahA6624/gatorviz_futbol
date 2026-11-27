@@ -1,0 +1,11 @@
+names:
+  0: ball
+  1: uf_player
+  2: opp_player
+  3: uf_goalkeeper
+  4: opp_goalkeeper
+  5: referee
+path: ../data
+train: ./images/train
+val: ./images/val
+test: ./images/test
