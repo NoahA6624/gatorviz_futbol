@@ -1,3 +1,7 @@
 .venv/
 
 data/
+.local-data/
+__pycache__/
+.ipynb_checkpoints/
+/models/tvcalib-segmentation.pt
